@@ -5,22 +5,98 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réalisations — Julien Dacky, BTS SIO SISR</title>
 <meta name="description" content="Portfolio de Julien Dacky, étudiant BTS SIO option SISR : support, systèmes et réseaux.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307182b'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EJD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
-<header><div class="wrap">
-<a class="marque" href="index.html">Julien Dacky — BTS SIO SISR</a>
-<nav><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="realisations.html">Réalisations</a><a href="competences.html">Compétences</a><a href="veille-technologique.html">Veille technologique</a><a href="veille-securite.html">Veille sécurité</a><a href="contact.html">Contact</a></nav>
-</div></header>
-<main>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="conteneur barre-interieur">
+    <a class="marque" href="index.html">
+      <span class="monogramme" aria-hidden="true">JD</span>
+      <span class="marque-texte">Julien Dacky<small>BTS SIO · Option SISR</small></span>
+    </a>
+    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="realisations.html">Réalisations</a><a href="competences.html">Compétences</a><a href="veille-technologique.html">Veille technologique</a><a href="veille-securite.html">Veille sécurité</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="contenu" class="conteneur">
+<section class="tete-page">
+<p class="kicker reveal">Projets et stage</p>
+<h1 class="reveal">Réalisations</h1>
+<p class="intro reveal">Chaque réalisation est présentée avec la même fiche en trois blocs : <strong>Contexte</strong>, <strong>Mission</strong>, <strong>Solution</strong>, suivie des compétences couvertes et des preuves associées. Les visuels sont des illustrations, pas des captures de mes travaux.</p>
+</section>
 
-<h1>Réalisations</h1>
-<p>Chaque réalisation est présentée avec la même fiche en trois blocs : <strong>Contexte</strong>, <strong>Mission</strong>, <strong>Solution</strong>, suivie des compétences couvertes et des preuves associées.</p>
-<div class="grille"><article class="carte"><h3><a href="projets/stadiumcompany.html">StadiumCompany</a></h3><p>Infrastructure systèmes et réseau virtualisée : Active Directory, DNS/DHCP en bascule (failover), pare-feu pfSense et supervision de sécurité avec le SIEM Wazuh, avec documentation d'exploitation.</p></article><article class="carte"><h3><a href="projets/techsolutions.html">TechSolutions</a></h3><p>Réseau d'entreprise multi-sites simulé sur Cisco Packet Tracer : VLAN, VLSM, routage inter-VLAN, NAT/PAT, ACL, DMZ et port-security, avec rapport technique complet.</p></article><article class="carte"><h3><a href="projets/virtualisation-reseau-local.html">Virtualisation & réseau local</a></h3><p>Création de machines virtuelles Windows Server et Linux, services DHCP et adressage IP statique, diagnostics réseau.</p></article><article class="carte"><h3><a href="projets/safeguard.html">SafeGuard</a></h3><p>Application web en PHP orienté objet (architecture MVC) avec accès par rôles, mots de passe hachés avec bcrypt et base de données MySQL.</p></article><article class="carte"><h3><a href="projets/stage-ammi.html">Stage support — AMMI Informatique</a></h3><p>Stage de support informatique au Mée-sur-Seine : incidents utilisateurs, postes Windows, comptes et droits d'accès, dépannage réseau, documentation.</p></article></div>
+<div class="grille-projets">
+<article class="carte-projet reveal">
+  <a class="carte-image" href="projets/stadiumcompany.html" tabindex="-1" aria-hidden="true">
+    <img src="assets/img/projet-stadiumcompany.webp" alt="" width="1280" height="720" loading="lazy">
+  </a>
+  <div class="carte-corps">
+    <p class="carte-soustitre">Projet d'infrastructure virtualisée</p>
+    <h3><a href="projets/stadiumcompany.html">StadiumCompany</a></h3>
+    <p>Infrastructure systèmes et réseau virtualisée : Active Directory, DNS/DHCP en bascule (failover), pare-feu pfSense et supervision de sécurité avec le SIEM Wazuh, avec documentation d'exploitation.</p>
+    <p class="etiquettes"><span class="etiquette">Active Directory</span><span class="etiquette">pfSense</span><span class="etiquette">Wazuh</span><span class="etiquette">DNS / DHCP</span></p>
+    <a class="lien-fleche" href="projets/stadiumcompany.html">Voir la fiche <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="carte-projet reveal">
+  <a class="carte-image" href="projets/techsolutions.html" tabindex="-1" aria-hidden="true">
+    <img src="assets/img/projet-techsolutions.webp" alt="" width="1280" height="720" loading="lazy">
+  </a>
+  <div class="carte-corps">
+    <p class="carte-soustitre">Projet réseau multi-sites (Packet Tracer)</p>
+    <h3><a href="projets/techsolutions.html">TechSolutions</a></h3>
+    <p>Réseau d'entreprise multi-sites simulé sur Cisco Packet Tracer : VLAN, VLSM, routage inter-VLAN, NAT/PAT, ACL, DMZ et port-security, avec rapport technique complet.</p>
+    <p class="etiquettes"><span class="etiquette">VLAN</span><span class="etiquette">VLSM</span><span class="etiquette">NAT / PAT</span><span class="etiquette">ACL · DMZ</span></p>
+    <a class="lien-fleche" href="projets/techsolutions.html">Voir la fiche <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="carte-projet reveal">
+  <a class="carte-image" href="projets/virtualisation-reseau-local.html" tabindex="-1" aria-hidden="true">
+    <img src="assets/img/projet-virtualisation.svg" alt="" width="1280" height="720" loading="lazy">
+  </a>
+  <div class="carte-corps">
+    <p class="carte-soustitre">Travaux pratiques systèmes et réseau</p>
+    <h3><a href="projets/virtualisation-reseau-local.html">Virtualisation &amp; réseau local</a></h3>
+    <p>Création de machines virtuelles Windows Server et Linux, services DHCP et adressage IP statique, diagnostics réseau.</p>
+    <p class="etiquettes"><span class="etiquette">VMware</span><span class="etiquette">VirtualBox</span><span class="etiquette">Windows Server</span><span class="etiquette">Linux</span></p>
+    <a class="lien-fleche" href="projets/virtualisation-reseau-local.html">Voir la fiche <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="carte-projet reveal">
+  <a class="carte-image" href="projets/safeguard.html" tabindex="-1" aria-hidden="true">
+    <img src="assets/img/projet-safeguard.svg" alt="" width="1280" height="720" loading="lazy">
+  </a>
+  <div class="carte-corps">
+    <p class="carte-soustitre">Application web (notions de développement)</p>
+    <h3><a href="projets/safeguard.html">SafeGuard</a></h3>
+    <p>Application web en PHP orienté objet (architecture MVC) avec accès par rôles, mots de passe hachés avec bcrypt et base de données MySQL.</p>
+    <p class="etiquettes"><span class="etiquette">PHP · MVC</span><span class="etiquette">MySQL</span><span class="etiquette">bcrypt</span><span class="etiquette">Rôles</span></p>
+    <a class="lien-fleche" href="projets/safeguard.html">Voir la fiche <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="carte-projet reveal">
+  <a class="carte-image" href="projets/stage-ammi.html" tabindex="-1" aria-hidden="true">
+    <img src="assets/img/projet-stage-ammi.webp" alt="" width="1280" height="720" loading="lazy">
+  </a>
+  <div class="carte-corps">
+    <p class="carte-soustitre">Stage de 5 semaines, juillet 2026</p>
+    <h3><a href="projets/stage-ammi.html">Stage support — AMMI Informatique</a></h3>
+    <p>Stage de support informatique au Mée-sur-Seine : incidents utilisateurs, postes Windows, comptes et droits d'accès, dépannage réseau, documentation.</p>
+    <p class="etiquettes"><span class="etiquette">Support utilisateur</span><span class="etiquette">Windows</span><span class="etiquette">Incidents</span><span class="etiquette">Documentation</span></p>
+    <a class="lien-fleche" href="projets/stage-ammi.html">Voir la fiche <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+</div>
 
 </main>
-<footer>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR ·
-<a href="mentions-legales.html">Mentions légales</a></footer>
+<footer>
+  <div class="conteneur pied-interieur">
+    <p>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR</p>
+    <p><a href="mentions-legales.html">Mentions légales</a> · <a href="contact.html">Contact</a></p>
+  </div>
+</footer>
 <script src="assets/script.js"></script>
 </body>
 </html>

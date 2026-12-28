@@ -5,44 +5,80 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veille sécurité — Julien Dacky, BTS SIO SISR</title>
 <meta name="description" content="Portfolio de Julien Dacky, étudiant BTS SIO option SISR : support, systèmes et réseaux.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307182b'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EJD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
-<header><div class="wrap">
-<a class="marque" href="index.html">Julien Dacky — BTS SIO SISR</a>
-<nav><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="realisations.html">Réalisations</a><a href="competences.html">Compétences</a><a href="veille-technologique.html">Veille technologique</a><a href="veille-securite.html">Veille sécurité</a><a href="contact.html">Contact</a></nav>
-</div></header>
-<main>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="conteneur barre-interieur">
+    <a class="marque" href="index.html">
+      <span class="monogramme" aria-hidden="true">JD</span>
+      <span class="marque-texte">Julien Dacky<small>BTS SIO · Option SISR</small></span>
+    </a>
+    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="realisations.html">Réalisations</a><a href="competences.html">Compétences</a><a href="veille-technologique.html">Veille technologique</a><a href="veille-securite.html">Veille sécurité</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="contenu" class="conteneur">
+<section class="tete-page">
+<p class="kicker reveal">Veille sécurité</p>
+<h1 class="reveal">Veille sécurité</h1>
+<p class="intro reveal">La veille sécurité surveille les failles et les menaces qui touchent les systèmes que j'administre en TP et en stage.</p>
+</section>
 
-<h1>Veille sécurité</h1>
-<p>La veille sécurité surveille les failles et les menaces qui touchent les systèmes que j'administre en TP et en stage.</p>
-<h2>Mon périmètre</h2>
-<p><span class="etiquette">Windows Server</span><span class="etiquette">Linux / Debian</span><span class="etiquette">pfSense</span><span class="etiquette">Active Directory</span><span class="etiquette">Wazuh</span><span class="etiquette">GLPI (à découvrir)</span></p>
-<h2>Sources officielles</h2>
-<table>
-<tr><th>Source</th><th>Pour quoi faire</th></tr>
-<tr><td><a href="https://www.cert.ssi.gouv.fr/">CERT-FR</a></td><td>Alertes et avis officiels, en priorité</td></tr>
-<tr><td><a href="https://cyber.gouv.fr/">ANSSI</a></td><td>Guides de durcissement et bonnes pratiques</td></tr>
-<tr><td><a href="https://www.cybermalveillance.gouv.fr/">cybermalveillance.gouv.fr</a></td><td>Menaces du moment et sensibilisation</td></tr>
-<tr><td><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td><td>Failles réellement exploitées par les attaquants</td></tr>
-<tr><td>Bulletins éditeurs</td><td>Microsoft Patch Tuesday (2e mardi du mois), Debian Security</td></tr>
-</table>
-<h2>Ma méthode de tri</h2>
-<ol>
-<li>Suis-je concerné ? Le système touché fait-il partie de mon périmètre ?</li>
-<li>Quelle gravité ? Score CVSS de la faille.</li>
-<li>Est-elle exploitée activement ? Vérification dans le catalogue CISA KEV.</li>
-<li>Agir ou documenter : correctif appliqué en laboratoire, ou mesure de contournement notée dans le journal.</li>
-</ol>
-<h2>Journal de veille sécurité</h2>
-<table>
-<tr><th>Date</th><th>Référence (CVE / avis)</th><th>Système</th><th>Gravité</th><th>Action</th></tr>
-<tr><td colspan="5">Journal créé en décembre 2026 — première alerte à traiter à venir.</td></tr>
-</table>
+<section class="section">
+  <h2 class="reveal"><span class="titre-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="16" height="6.5" rx="1.6"/><circle cx="7.6" cy="7.2" r=".9" fill="currentColor"/><circle cx="7.6" cy="16.7" r=".9" fill="currentColor"/></svg></span> Mon périmètre</h2>
+  <p class="etiquettes grandes reveal">
+    <span class="etiquette">Windows Server</span><span class="etiquette">Linux / Debian</span>
+    <span class="etiquette">pfSense</span><span class="etiquette">Active Directory</span>
+    <span class="etiquette">Wazuh</span><span class="etiquette">GLPI (à découvrir)</span>
+  </p>
+</section>
+
+<section class="section">
+  <h2 class="reveal"><span class="titre-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 2.6v5.2c0 4.6-2.9 7.8-7 9.7-4.1-1.9-7-5.1-7-9.7V5.6z"/><path d="M9 11.6l2.2 2.2L15.4 9.6"/></svg></span> Sources officielles</h2>
+  <div class="tableau-conteneur reveal">
+  <table>
+    <thead><tr><th scope="col">Source</th><th scope="col">Pour quoi faire</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://www.cert.ssi.gouv.fr/">CERT-FR</a></td><td>Alertes et avis officiels, en priorité</td></tr>
+      <tr><td><a href="https://cyber.gouv.fr/">ANSSI</a></td><td>Guides de durcissement et bonnes pratiques</td></tr>
+      <tr><td><a href="https://www.cybermalveillance.gouv.fr/">cybermalveillance.gouv.fr</a></td><td>Menaces du moment et sensibilisation</td></tr>
+      <tr><td><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td><td>Failles réellement exploitées par les attaquants</td></tr>
+      <tr><td>Bulletins éditeurs</td><td>Microsoft Patch Tuesday (2e mardi du mois), Debian Security</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="reveal"><span class="titre-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1" fill="currentColor"/><path d="M12 12L18.4 6.6"/></svg></span> Ma méthode de tri</h2>
+  <ol class="etapes">
+    <li class="reveal"><strong>Suis-je concerné ?</strong> Le système touché fait-il partie de mon périmètre ?</li>
+    <li class="reveal"><strong>Quelle gravité ?</strong> Score CVSS de la faille.</li>
+    <li class="reveal"><strong>Est-elle exploitée activement ?</strong> Vérification dans le catalogue CISA KEV.</li>
+    <li class="reveal"><strong>Agir ou documenter :</strong> correctif appliqué en laboratoire, ou mesure de contournement notée dans le journal.</li>
+  </ol>
+</section>
+
+<section class="section">
+  <h2 class="reveal">Journal de veille sécurité</h2>
+  <div class="tableau-conteneur reveal">
+  <table>
+    <thead><tr><th scope="col">Date</th><th scope="col">Référence (CVE / avis)</th><th scope="col">Système</th><th scope="col">Gravité</th><th scope="col">Action</th></tr></thead>
+    <tbody><tr><td colspan="5">Journal créé en décembre 2026 — première alerte à traiter à venir.</td></tr></tbody>
+  </table>
+  </div>
+</section>
 
 </main>
-<footer>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR ·
-<a href="mentions-legales.html">Mentions légales</a></footer>
+<footer>
+  <div class="conteneur pied-interieur">
+    <p>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR</p>
+    <p><a href="mentions-legales.html">Mentions légales</a> · <a href="contact.html">Contact</a></p>
+  </div>
+</footer>
 <script src="assets/script.js"></script>
 </body>
 </html>

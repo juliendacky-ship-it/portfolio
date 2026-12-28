@@ -5,47 +5,90 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veille technologique — Julien Dacky, BTS SIO SISR</title>
 <meta name="description" content="Portfolio de Julien Dacky, étudiant BTS SIO option SISR : support, systèmes et réseaux.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307182b'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EJD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
-<header><div class="wrap">
-<a class="marque" href="index.html">Julien Dacky — BTS SIO SISR</a>
-<nav><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="realisations.html">Réalisations</a><a href="competences.html">Compétences</a><a href="veille-technologique.html">Veille technologique</a><a href="veille-securite.html">Veille sécurité</a><a href="contact.html">Contact</a></nav>
-</div></header>
-<main>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="conteneur barre-interieur">
+    <a class="marque" href="index.html">
+      <span class="monogramme" aria-hidden="true">JD</span>
+      <span class="marque-texte">Julien Dacky<small>BTS SIO · Option SISR</small></span>
+    </a>
+    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="realisations.html">Réalisations</a><a href="competences.html">Compétences</a><a href="veille-technologique.html">Veille technologique</a><a href="veille-securite.html">Veille sécurité</a><a href="contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="contenu" class="conteneur">
+<section class="tete-page">
+<p class="kicker reveal">Veille technologique</p>
+<h1 class="reveal">Veille technologique</h1>
 
-<h1>Veille technologique</h1>
-<div class="bloc"><h2>Mon thème</h2>
-<p><strong>« Un SIEM open source comme Wazuh peut-il suffire à détecter les attaques dans une PME ? »</strong></p>
-<p>Pourquoi ce thème : j'ai déployé Wazuh dans mon projet StadiumCompany pour superviser les journaux d'une infrastructure virtualisée. La question se pose concrètement pour les petites structures : un outil gratuit et open source peut-il remplacer un SIEM commercial, et à quelles conditions (réglages, règles de détection, temps d'administration) ? Le sujet évolue chaque mois : nouvelles règles, nouvelles attaques, retours d'expérience.</p></div>
-<h2>Mots-clés suivis</h2>
-<p><span class="etiquette">SIEM open source</span><span class="etiquette">Wazuh</span><span class="etiquette">détection d'intrusion</span><span class="etiquette">SOC PME</span><span class="etiquette">open source SIEM</span><span class="etiquette">threat detection</span><span class="etiquette">XDR</span><span class="etiquette">règles Sigma / MITRE ATT&amp;CK</span></p>
-<h2>Sources suivies</h2>
-<ul>
-<li><a href="https://cyber.gouv.fr/">ANSSI</a> et <a href="https://www.cert.ssi.gouv.fr/">CERT-FR</a> — sources officielles françaises.</li>
-<li><a href="https://documentation.wazuh.com/">Documentation officielle Wazuh</a> et blog de l'éditeur — nouveautés et règles de détection.</li>
-<li><a href="https://www.it-connect.fr/">IT-Connect</a> — actualité et tutoriels sécurité en français.</li>
-<li>Presse spécialisée sécurité (LeMagIT, Zataz) — retours d'expérience et attaques récentes.</li>
-</ul>
-<h2>Ma méthode</h2>
-<ol>
-<li>Collecte automatique : flux RSS dans un lecteur (Feedly ou Inoreader) + alertes Google Alerts sur mes mots-clés.</li>
-<li>30 minutes par semaine pour lire et trier les articles.</li>
-<li>Pour chaque article retenu : une fiche de lecture datée, avec résumé et analyse « qu'est-ce que ça change pour un administrateur ? ».</li>
-<li>Une synthèse mensuelle publiée sur cette page.</li>
-</ol>
-<h2>Journal de veille</h2>
-<p>Démarrage de la veille : décembre 2026. Les fiches de lecture seront ajoutées ici au fil des semaines, datées, avec mon analyse.</p>
-<table>
-<tr><th>Date</th><th>Source</th><th>Article</th><th>Mon analyse</th></tr>
-<tr><td colspan="4">Aucune fiche pour le moment — première lecture à venir.</td></tr>
-</table>
-<h2>Synthèses mensuelles</h2>
-<p>À venir : une synthèse par mois sur l'évolution du sujet.</p>
+</section>
+
+<section class="bandeau-theme reveal">
+  <span class="bandeau-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1" fill="currentColor"/><path d="M12 12L18.4 6.6"/></svg></span>
+  <div>
+    <p class="kicker">Mon thème</p>
+    <p class="theme-question">« Un SIEM open source comme Wazuh peut-il suffire à détecter les attaques dans une PME ? »</p>
+    <p>Pourquoi ce thème : j'ai déployé Wazuh dans mon projet StadiumCompany pour superviser les journaux d'une infrastructure virtualisée. La question se pose concrètement pour les petites structures : un outil gratuit et open source peut-il remplacer un SIEM commercial, et à quelles conditions (réglages, règles de détection, temps d'administration) ? Le sujet évolue chaque mois : nouvelles règles, nouvelles attaques, retours d'expérience.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="reveal">Mots-clés suivis</h2>
+  <p class="etiquettes grandes reveal">
+    <span class="etiquette">SIEM open source</span><span class="etiquette">Wazuh</span>
+    <span class="etiquette">détection d'intrusion</span><span class="etiquette">SOC PME</span>
+    <span class="etiquette">open source SIEM</span><span class="etiquette">threat detection</span>
+    <span class="etiquette">XDR</span><span class="etiquette">règles Sigma / MITRE ATT&amp;CK</span>
+  </p>
+</section>
+
+<section class="section deux-cartes">
+  <article class="carte reveal">
+    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.8h6"/></svg></span>
+    <h3>Sources suivies</h3>
+    <ul>
+      <li><a href="https://cyber.gouv.fr/">ANSSI</a> et <a href="https://www.cert.ssi.gouv.fr/">CERT-FR</a> — sources officielles françaises.</li>
+      <li><a href="https://documentation.wazuh.com/">Documentation officielle Wazuh</a> et blog de l'éditeur — nouveautés et règles de détection.</li>
+      <li><a href="https://www.it-connect.fr/">IT-Connect</a> — actualité et tutoriels sécurité en français.</li>
+      <li>Presse spécialisée sécurité (LeMagIT, Zataz) — retours d'expérience et attaques récentes.</li>
+    </ul>
+  </article>
+  <article class="carte reveal">
+    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2.8 12S6 5.8 12 5.8 21.2 12 21.2 12 18 18.2 12 18.2 2.8 12 2.8 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+    <h3>Ma méthode</h3>
+    <ol>
+      <li>Collecte automatique : flux RSS dans un lecteur (Feedly ou Inoreader) + alertes Google Alerts sur mes mots-clés.</li>
+      <li>30 minutes par semaine pour lire et trier les articles.</li>
+      <li>Pour chaque article retenu : une fiche de lecture datée, avec résumé et analyse « qu'est-ce que ça change pour un administrateur ? ».</li>
+      <li>Une synthèse mensuelle publiée sur cette page.</li>
+    </ol>
+  </article>
+</section>
+
+<section class="section">
+  <h2 class="reveal">Journal de veille</h2>
+  <p class="reveal">Démarrage de la veille : décembre 2026. Les fiches de lecture seront ajoutées ici au fil des semaines, datées, avec mon analyse.</p>
+  <div class="tableau-conteneur reveal">
+  <table>
+    <thead><tr><th scope="col">Date</th><th scope="col">Source</th><th scope="col">Article</th><th scope="col">Mon analyse</th></tr></thead>
+    <tbody><tr><td colspan="4">Aucune fiche pour le moment — première lecture à venir.</td></tr></tbody>
+  </table>
+  </div>
+  <h2 class="reveal">Synthèses mensuelles</h2>
+  <p class="reveal">À venir : une synthèse par mois sur l'évolution du sujet.</p>
+</section>
 
 </main>
-<footer>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR ·
-<a href="mentions-legales.html">Mentions légales</a></footer>
+<footer>
+  <div class="conteneur pied-interieur">
+    <p>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR</p>
+    <p><a href="mentions-legales.html">Mentions légales</a> · <a href="contact.html">Contact</a></p>
+  </div>
+</footer>
 <script src="assets/script.js"></script>
 </body>
 </html>
