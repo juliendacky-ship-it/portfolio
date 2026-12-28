@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="titre desc">
+  <title id="titre">Illustration de machines virtuelles sur un serveur</title>
+  <desc id="desc">Un serveur physique héberge plusieurs machines virtuelles reliées à un réseau local.</desc>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182b"/><stop offset="1" stop-color="#0a2a47"/>
+    </linearGradient>
+    <linearGradient id="ecran" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123a5e"/><stop offset="1" stop-color="#0b2440"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grille" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#22d3ee" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="halo" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="flou"/>
+      <feMerge><feMergeNode in="flou"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#fond)"/>
+  <rect width="1280" height="720" fill="url(#grille)"/>
+  <circle cx="1080" cy="110" r="190" fill="#22d3ee" opacity=".07"/>
+  <circle cx="150" cy="620" r="220" fill="#2dd4bf" opacity=".06"/>
+  <!-- Lignes du réseau local -->
+  <g stroke="#22d3ee" stroke-opacity=".55" stroke-width="3" fill="none">
+    <path d="M640 470 L250 580"/><path d="M640 470 L1030 580"/>
+    <path d="M640 470 L640 600"/><path d="M250 580 L640 600 L1030 580"/>
+  </g>
+  <g fill="#22d3ee" filter="url(#halo)">
+    <circle cx="445" cy="525" r="7"/><circle cx="835" cy="525" r="7"/>
+    <circle cx="640" cy="540" r="7"/><circle cx="445" cy="590" r="6"/><circle cx="835" cy="590" r="6"/>
+  </g>
+  <!-- Serveur physique (hyperviseur) -->
+  <g>
+    <rect x="440" y="400" width="400" height="110" rx="18" fill="#0d2c4c" stroke="#22d3ee" stroke-opacity=".7" stroke-width="3"/>
+    <rect x="440" y="400" width="400" height="34" rx="17" fill="url(#cyan)" opacity=".85"/>
+    <g fill="#07182b"><circle cx="478" cy="417" r="7"/><circle cx="508" cy="417" r="7"/><circle cx="538" cy="417" r="7"/></g>
+    <g fill="#22d3ee"><rect x="475" y="455" width="150" height="12" rx="6" opacity=".8"/><rect x="475" y="480" width="100" height="12" rx="6" opacity=".5"/></g>
+    <g fill="#fbbf24"><circle cx="770" cy="461" r="8"/><circle cx="800" cy="461" r="8" opacity=".55"/></g>
+    <rect x="700" y="478" width="105" height="14" rx="7" fill="#2dd4bf" opacity=".7"/>
+  </g>
+  <!-- Trois machines virtuelles au-dessus de l'hyperviseur -->
+  <g stroke="#22d3ee" stroke-opacity=".5" stroke-width="3" stroke-dasharray="8 8">
+    <path d="M320 330 L540 400"/><path d="M640 300 L640 400"/><path d="M960 330 L740 400"/>
+  </g>
+  <!-- VM 1 : serveur -->
+  <g>
+    <rect x="180" y="170" width="280" height="175" rx="16" fill="url(#ecran)" stroke="#22d3ee" stroke-width="3"/>
+    <path d="M180 186a16 16 0 0 1 16-16h248a16 16 0 0 1 16 16v22H180z" fill="#0e3358"/>
+    <g fill="#22d3ee"><circle cx="208" cy="189" r="6"/><circle cx="232" cy="189" r="6" opacity=".6"/><circle cx="256" cy="189" r="6" opacity=".35"/></g>
+    <g fill="#0d2c4c" stroke="#2dd4bf" stroke-opacity=".8" stroke-width="2">
+      <rect x="215" y="228" width="210" height="30" rx="8"/><rect x="215" y="268" width="210" height="30" rx="8"/>
+    </g>
+    <g fill="#2dd4bf"><circle cx="238" cy="243" r="6"/><circle cx="238" cy="283" r="6"/><rect x="258" y="237" width="90" height="11" rx="5" opacity=".8"/><rect x="258" y="277" width="65" height="11" rx="5" opacity=".6"/></g>
+  </g>
+  <!-- VM 2 : graphique de supervision -->
+  <g>
+    <rect x="500" y="120" width="280" height="175" rx="16" fill="url(#ecran)" stroke="#2dd4bf" stroke-width="3"/>
+    <path d="M500 136a16 16 0 0 1 16-16h248a16 16 0 0 1 16 16v22H500z" fill="#0e3358"/>
+    <g fill="#2dd4bf"><circle cx="528" cy="139" r="6"/><circle cx="552" cy="139" r="6" opacity=".6"/><circle cx="576" cy="139" r="6" opacity=".35"/></g>
+    <path d="M535 255 L590 215 L635 235 L690 185 L745 205" fill="none" stroke="url(#cyan)" stroke-width="6" stroke-linecap="round" filter="url(#halo)"/>
+    <g fill="#fbbf24"><circle cx="690" cy="185" r="8"/></g>
+    <g fill="#22d3ee" opacity=".75"><rect x="535" y="268" width="34" height="14" rx="4"/><rect x="580" y="258" width="34" height="24" rx="4"/><rect x="625" y="248" width="34" height="34" rx="4"/><rect x="670" y="238" width="34" height="44" rx="4"/></g>
+  </g>
+  <!-- VM 3 : terminal -->
+  <g>
+    <rect x="820" y="170" width="280" height="175" rx="16" fill="url(#ecran)" stroke="#22d3ee" stroke-width="3"/>
+    <path d="M820 186a16 16 0 0 1 16-16h248a16 16 0 0 1 16 16v22H820z" fill="#0e3358"/>
+    <g fill="#22d3ee"><circle cx="848" cy="189" r="6"/><circle cx="872" cy="189" r="6" opacity=".6"/><circle cx="896" cy="189" r="6" opacity=".35"/></g>
+    <path d="M855 232 l26 18 -26 18" fill="none" stroke="#2dd4bf" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="895" y="258" width="70" height="12" rx="6" fill="#e8f2f8" opacity=".85"/>
+    <g fill="#22d3ee"><rect x="855" y="288" width="180" height="11" rx="5" opacity=".65"/><rect x="855" y="310" width="130" height="11" rx="5" opacity=".4"/></g>
+  </g>
+  <!-- Postes du réseau local -->
+  <g>
+    <rect x="165" y="545" width="170" height="105" rx="12" fill="url(#ecran)" stroke="#22d3ee" stroke-opacity=".8" stroke-width="3"/>
+    <rect x="188" y="568" width="124" height="14" rx="7" fill="#22d3ee" opacity=".8"/>
+    <rect x="188" y="595" width="88" height="14" rx="7" fill="#2dd4bf" opacity=".6"/>
+    <path d="M250 650v28M205 678h90" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/>
+    <rect x="945" y="545" width="170" height="105" rx="12" fill="url(#ecran)" stroke="#22d3ee" stroke-opacity=".8" stroke-width="3"/>
+    <circle cx="1030" cy="588" r="24" fill="none" stroke="#2dd4bf" stroke-width="7"/>
+    <path d="M1030 576v14l10 8" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1030 650v28M985 678h90" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/>
+    <rect x="565" y="585" width="150" height="62" rx="12" fill="#0d2c4c" stroke="#2dd4bf" stroke-width="3"/>
+    <g fill="#2dd4bf"><circle cx="600" cy="616" r="7"/><circle cx="632" cy="616" r="7" opacity=".6"/><circle cx="664" cy="616" r="7" opacity=".35"/></g>
+    <path d="M600 585c6-26 54-26 60 0M588 572c14-40 90-40 104 0" fill="none" stroke="#22d3ee" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g fill="#fbbf24"><circle cx="120" cy="140" r="5"/><circle cx="1170" cy="300" r="5"/><circle cx="90" cy="420" r="4"/><circle cx="1200" cy="520" r="4"/></g>
+</svg>

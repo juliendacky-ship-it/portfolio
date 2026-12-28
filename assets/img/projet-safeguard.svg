@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="titre desc">
+  <title id="titre">Illustration d'une application web sécurisée</title>
+  <desc id="desc">Un bouclier protège une fenêtre d'application web et une base de données, avec des comptes utilisateurs par rôles.</desc>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182b"/><stop offset="1" stop-color="#0a2a47"/>
+    </linearGradient>
+    <linearGradient id="ecran" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123a5e"/><stop offset="1" stop-color="#0b2440"/>
+    </linearGradient>
+    <linearGradient id="bouclier" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#164e7e"/><stop offset="1" stop-color="#0d2c4c"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grille" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#22d3ee" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="halo" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="flou"/>
+      <feMerge><feMergeNode in="flou"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#fond)"/>
+  <rect width="1280" height="720" fill="url(#grille)"/>
+  <circle cx="640" cy="360" r="300" fill="#22d3ee" opacity=".06"/>
+  <circle cx="640" cy="360" r="225" fill="none" stroke="#22d3ee" stroke-opacity=".25" stroke-width="2" stroke-dasharray="6 12"/>
+  <!-- Fenêtre d'application web -->
+  <g>
+    <rect x="130" y="150" width="430" height="400" rx="20" fill="url(#ecran)" stroke="#22d3ee" stroke-opacity=".8" stroke-width="3"/>
+    <path d="M130 170a20 20 0 0 1 20-20h390a20 20 0 0 1 20 20v30H130z" fill="#0e3358"/>
+    <g fill="#22d3ee"><circle cx="165" cy="175" r="7"/><circle cx="193" cy="175" r="7" opacity=".6"/><circle cx="221" cy="175" r="7" opacity=".35"/></g>
+    <rect x="260" y="163" width="250" height="24" rx="12" fill="#07182b" opacity=".65"/>
+    <circle cx="285" cy="175" r="7" fill="none" stroke="#2dd4bf" stroke-width="3"/>
+    <path d="M290 180l8 8" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/>
+    <!-- Formulaire de connexion stylisé -->
+    <circle cx="345" cy="268" r="34" fill="#0d2c4c" stroke="#2dd4bf" stroke-width="3"/>
+    <circle cx="345" cy="256" r="13" fill="#2dd4bf"/>
+    <path d="M318 292c7-18 47-18 54 0" fill="#2dd4bf"/>
+    <rect x="200" y="330" width="290" height="46" rx="12" fill="#07182b" opacity=".55" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2"/>
+    <circle cx="232" cy="353" r="10" fill="none" stroke="#22d3ee" stroke-width="3"/>
+    <rect x="258" y="346" width="150" height="13" rx="6" fill="#e8f2f8" opacity=".75"/>
+    <rect x="200" y="395" width="290" height="46" rx="12" fill="#07182b" opacity=".55" stroke="#22d3ee" stroke-opacity=".5" stroke-width="2"/>
+    <g fill="#fbbf24"><circle cx="232" cy="418" r="6"/><circle cx="258" cy="418" r="6"/><circle cx="284" cy="418" r="6"/><circle cx="310" cy="418" r="6"/><circle cx="336" cy="418" r="6"/></g>
+    <rect x="200" y="462" width="290" height="50" rx="14" fill="url(#cyan)"/>
+    <path d="M310 487h70M368 474l14 13-14 13" fill="none" stroke="#07182b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Base de données -->
+  <g>
+    <ellipse cx="985" cy="215" rx="150" ry="42" fill="#164e7e" stroke="#22d3ee" stroke-width="3"/>
+    <path d="M835 215v105c0 23 67 42 150 42s150-19 150-42V215" fill="#0d2c4c" stroke="#22d3ee" stroke-width="3"/>
+    <path d="M835 268c0 23 67 42 150 42s150-19 150-42" fill="none" stroke="#2dd4bf" stroke-opacity=".7" stroke-width="3"/>
+    <path d="M835 320v105c0 23 67 42 150 42s150-19 150-42V320" fill="#0b2440" stroke="#22d3ee" stroke-opacity=".7" stroke-width="3"/>
+    <path d="M835 373c0 23 67 42 150 42s150-19 150-42" fill="none" stroke="#2dd4bf" stroke-opacity=".5" stroke-width="3"/>
+    <g fill="#22d3ee"><circle cx="905" cy="215" r="7"/><circle cx="945" cy="215" r="7" opacity=".6"/><circle cx="985" cy="215" r="7" opacity=".35"/></g>
+    <g fill="#fbbf24"><circle cx="905" cy="392" r="7"/><circle cx="945" cy="392" r="7" opacity=".6"/></g>
+  </g>
+  <!-- Liaisons application, bouclier, base -->
+  <g stroke="#22d3ee" stroke-opacity=".6" stroke-width="3" stroke-dasharray="8 8" fill="none">
+    <path d="M560 320 L585 340"/><path d="M700 340 L835 320"/>
+  </g>
+  <!-- Bouclier central avec cadenas -->
+  <g filter="url(#halo)">
+    <path d="M640 190l120 44v110c0 92-52 152-120 190-68-38-120-98-120-190V234z" fill="url(#bouclier)" stroke="url(#cyan)" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M640 225l88 32v88c0 68-38 113-88 142-50-29-88-74-88-142v-88z" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="592" y="345" width="96" height="82" rx="14" fill="url(#cyan)"/>
+    <path d="M610 345v-28a30 30 0 0 1 60 0v28" fill="none" stroke="#2dd4bf" stroke-width="13"/>
+    <circle cx="640" cy="378" r="13" fill="#07182b"/>
+    <path d="M640 385v22" stroke="#07182b" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <!-- Badges de rôles utilisateurs -->
+  <g font-family="system-ui, sans-serif">
+    <g>
+      <rect x="120" y="590" width="210" height="64" rx="32" fill="#0d2c4c" stroke="#fbbf24" stroke-width="3"/>
+      <circle cx="168" cy="622" r="17" fill="#fbbf24"/>
+      <path d="M160 622l6 6 11-12" fill="none" stroke="#07182b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="198" y="613" width="100" height="17" rx="8" fill="#e8f2f8" opacity=".85"/>
+    </g>
+    <g>
+      <rect x="535" y="590" width="210" height="64" rx="32" fill="#0d2c4c" stroke="#22d3ee" stroke-width="3"/>
+      <circle cx="583" cy="622" r="17" fill="#22d3ee"/>
+      <path d="M575 622l6 6 11-12" fill="none" stroke="#07182b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="613" y="613" width="100" height="17" rx="8" fill="#e8f2f8" opacity=".85"/>
+    </g>
+    <g>
+      <rect x="950" y="590" width="210" height="64" rx="32" fill="#0d2c4c" stroke="#2dd4bf" stroke-width="3"/>
+      <circle cx="998" cy="622" r="17" fill="#2dd4bf"/>
+      <path d="M990 622l6 6 11-12" fill="none" stroke="#07182b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="1028" y="613" width="100" height="17" rx="8" fill="#e8f2f8" opacity=".85"/>
+    </g>
+  </g>
+  <g fill="#fbbf24"><circle cx="90" cy="110" r="5"/><circle cx="1190" cy="130" r="5"/><circle cx="1160" cy="520" r="4"/><circle cx="80" cy="470" r="4"/></g>
+</svg>
