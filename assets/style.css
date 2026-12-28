@@ -1,0 +1,20 @@
+/* Portfolio Julien Dacky - feuille de style unique, sans framework */
+:root{--bleu:#0f3b57;--teal:#0e7c7b;--fond:#f6f8f9;--texte:#1d2a32;--gris:#5b6b74;--carte:#fff;--bord:#dbe4e8}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--fond);color:var(--texte);line-height:1.6}
+header{background:var(--bleu);color:#fff;padding:1rem}header .wrap{max-width:1000px;margin:auto}
+header a{color:#fff;text-decoration:none}.marque{font-weight:700;font-size:1.15rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}nav a{padding:.35rem .7rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;font-size:.92rem}
+nav a:hover,nav a.actif{background:var(--teal);border-color:var(--teal)}
+main{max-width:1000px;margin:auto;padding:1.2rem 1rem 3rem}
+.hero{background:linear-gradient(135deg,var(--bleu),var(--teal));color:#fff;border-radius:16px;padding:2rem 1.4rem}
+.hero h1{margin:.2rem 0;font-size:2rem}.hero p{max-width:44rem}
+.bouton{display:inline-block;background:#fff;color:var(--bleu);padding:.55rem 1rem;border-radius:999px;text-decoration:none;font-weight:600;margin:.3rem .3rem 0 0}
+.bouton.secondaire{background:transparent;color:#fff;border:1px solid #fff}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:14px;padding:1rem 1.1rem}
+.carte h3{margin-top:.2rem}.etiquette{display:inline-block;background:#e3f0ef;color:var(--bleu);border-radius:999px;padding:.1rem .6rem;font-size:.82rem;margin:.15rem .15rem .15rem 0}
+a{color:var(--teal)}table{width:100%;border-collapse:collapse;background:#fff}th,td{border:1px solid var(--bord);padding:.55rem;text-align:left;vertical-align:top}th{background:#e9f1f3}
+.bloc{background:#fff;border-left:4px solid var(--teal);border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+.a-completer{background:#fff7e0;border:1px dashed #c9a227;border-radius:8px;padding:.8rem 1rem}
+footer{background:#e9f1f3;color:var(--gris);padding:1.2rem 1rem;text-align:center;font-size:.92rem}
+@media(max-width:640px){.hero h1{font-size:1.55rem}table{font-size:.9rem}}
