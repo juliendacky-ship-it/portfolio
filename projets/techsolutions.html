@@ -5,31 +5,79 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TechSolutions — Julien Dacky, BTS SIO SISR</title>
 <meta name="description" content="Portfolio de Julien Dacky, étudiant BTS SIO option SISR : support, systèmes et réseaux.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307182b'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EJD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/style.css">
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
-<header><div class="wrap">
-<a class="marque" href="../index.html">Julien Dacky — BTS SIO SISR</a>
-<nav><a href="../index.html">Accueil</a><a href="../parcours.html">Parcours</a><a href="../realisations.html">Réalisations</a><a href="../competences.html">Compétences</a><a href="../veille-technologique.html">Veille technologique</a><a href="../veille-securite.html">Veille sécurité</a><a href="../contact.html">Contact</a></nav>
-</div></header>
-<main>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="conteneur barre-interieur">
+    <a class="marque" href="../index.html">
+      <span class="monogramme" aria-hidden="true">JD</span>
+      <span class="marque-texte">Julien Dacky<small>BTS SIO · Option SISR</small></span>
+    </a>
+    <nav aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../parcours.html">Parcours</a><a href="../realisations.html">Réalisations</a><a href="../competences.html">Compétences</a><a href="../veille-technologique.html">Veille technologique</a><a href="../veille-securite.html">Veille sécurité</a><a href="../contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="contenu" class="conteneur">
 
-<h1>TechSolutions</h1>
-<p><em>Projet réseau multi-sites (Packet Tracer)</em></p>
-<div class="bloc"><h2>Contexte</h2><p>Projet de formation : une entreprise fictive avec plusieurs sites à interconnecter, en séparant les services et en protégeant les accès.</p></div>
-<div class="bloc"><h2>Mission</h2><p>Concevoir l'adressage et la segmentation du réseau, assurer le routage entre VLAN et vers l'extérieur, et appliquer des règles de sécurité, le tout documenté dans un rapport technique.</p></div>
-<div class="bloc"><h2>Solution</h2><p>Plan d'adressage en VLSM ; VLAN par service ; routage inter-VLAN ; NAT/PAT pour l'accès Internet ; listes de contrôle d'accès (ACL) ; zone démilitarisée (DMZ) pour les services exposés ; port-security sur les commutateurs ; maquette validée sur Packet Tracer et rapport technique rédigé.</p></div>
-<h2>Compétences couvertes</h2>
-<ul><li><strong>Gérer le patrimoine informatique</strong> — conception et documentation de l'architecture réseau de l'entreprise.</li><li><strong>Mettre à disposition des utilisateurs un service informatique</strong> — mise en place de la connectivité entre sites et services.</li><li><strong>Travailler en mode projet</strong> — rapport technique structuré, du cahier des charges aux tests.</li></ul>
-<h2>Outils et technologies</h2>
-<p>Cisco Packet Tracer, VLAN, VLSM, NAT/PAT, ACL, DMZ, port-security</p>
-<div class="a-completer"><h2>Preuves à ajouter</h2>
-<p>Schéma, captures anonymisées (sans adresse IP publique, nom d'utilisateur ni mot de passe), compte rendu et tests de validation : à déposer ici par Julien avant l'épreuve.</p></div>
-<p><a href="../realisations.html">← Toutes les réalisations</a></p>
+<p class="fil-ariane reveal"><a href="../realisations.html">Réalisations</a> <span aria-hidden="true">/</span> TechSolutions</p>
+<figure class="bandeau-projet reveal">
+  <img src="../assets/img/projet-techsolutions.webp" alt="Illustration de trois bâtiments d'entreprise reliés par un réseau sécurisé" width="1280" height="720">
+  <figcaption>Illustration de présentation — ce n'est pas une capture du projet.</figcaption>
+</figure>
+<section class="tete-projet">
+  <p class="kicker reveal">Projet réseau multi-sites (Packet Tracer)</p>
+  <h1 class="reveal">TechSolutions</h1>
+  <p class="etiquettes grandes reveal"><span class="etiquette">VLAN</span><span class="etiquette">VLSM</span><span class="etiquette">NAT / PAT</span><span class="etiquette">ACL · DMZ</span></p>
+</section>
+
+<div class="grille-fiche">
+  <article class="bloc-fiche reveal">
+    <span class="bloc-numero">01</span>
+    <h2>Contexte</h2>
+    <p>Projet de formation : une entreprise fictive avec plusieurs sites à interconnecter, en séparant les services et en protégeant les accès.</p>
+  </article>
+  <article class="bloc-fiche reveal">
+    <span class="bloc-numero">02</span>
+    <h2>Mission</h2>
+    <p>Concevoir l'adressage et la segmentation du réseau, assurer le routage entre VLAN et vers l'extérieur, et appliquer des règles de sécurité, le tout documenté dans un rapport technique.</p>
+  </article>
+  <article class="bloc-fiche bloc-solution reveal">
+    <span class="bloc-numero">03</span>
+    <h2>Solution</h2>
+    <p>Plan d'adressage en VLSM ; VLAN par service ; routage inter-VLAN ; NAT/PAT pour l'accès Internet ; listes de contrôle d'accès (ACL) ; zone démilitarisée (DMZ) pour les services exposés ; port-security sur les commutateurs ; maquette validée sur Packet Tracer et rapport technique rédigé.</p>
+  </article>
+</div>
+
+<section class="section deux-cartes">
+  <article class="carte reveal">
+    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
+    <h3>Compétences couvertes</h3>
+    <ul><li><strong>Gérer le patrimoine informatique</strong> — conception et documentation de l'architecture réseau de l'entreprise.</li><li><strong>Mettre à disposition des utilisateurs un service informatique</strong> — mise en place de la connectivité entre sites et services.</li><li><strong>Travailler en mode projet</strong> — rapport technique structuré, du cahier des charges aux tests.</li></ul>
+  </article>
+  <article class="carte reveal">
+    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8.5 7L4 12l4.5 5M15.5 7L20 12l-4.5 5M13.4 4.5l-2.8 15"/></svg></span>
+    <h3>Outils et technologies</h3>
+    <p>Cisco Packet Tracer, VLAN, VLSM, NAT/PAT, ACL, DMZ, port-security</p>
+  </article>
+</section>
+
+<div class="a-completer reveal">
+  <h2>Preuves à ajouter</h2>
+  <p>Schéma, captures anonymisées (sans adresse IP publique, nom d'utilisateur ni mot de passe), compte rendu et tests de validation : à déposer ici par Julien avant l'épreuve.</p>
+</div>
+
+<p class="retour reveal"><a class="lien-fleche" href="../realisations.html"><span aria-hidden="true">←</span> Toutes les réalisations</a></p>
 
 </main>
-<footer>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR ·
-<a href="../mentions-legales.html">Mentions légales</a></footer>
+<footer>
+  <div class="conteneur pied-interieur">
+    <p>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR</p>
+    <p><a href="../mentions-legales.html">Mentions légales</a> · <a href="../contact.html">Contact</a></p>
+  </div>
+</footer>
 <script src="../assets/script.js"></script>
 </body>
 </html>
