@@ -486,3 +486,38 @@ nav a { font-size: .88rem; padding: .38rem .68rem; }
   .certif-tete { flex-direction: column; align-items: flex-start; }
   .certif-carte { padding: 1.4rem 1.3rem; }
 }
+
+/* --- v4 : alignement attendus S1, suivi, rubriques et emplacements --- */
+nav a { font-size: .84rem; padding: .36rem .6rem; }
+.statut-afaire {
+  background: rgba(248, 113, 113, .12); border: 1px solid rgba(248, 113, 113, .55);
+  color: #fca5a5;
+}
+.grille-attendus { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.carte-acces .carte-soustitre { margin-top: 0; }
+.tableau-avancement { min-width: 760px; }
+.tableau-avancement th[scope="row"] { color: var(--texte); }
+.tableau-avancement td { color: var(--texte-doux); vertical-align: top; }
+.tableau-avancement .statut { margin-bottom: .35rem; white-space: nowrap; }
+.documents-synthese { text-align: left !important; min-width: 190px; }
+.documents-synthese a { font-weight: 650; }
+.a-joindre { color: #fcd34d; font-size: .86rem; }
+.grille-rubriques .bloc-fiche { scroll-margin-top: 110px; }
+.bloc-fiche ul, .bloc-fiche ol { color: var(--texte-doux); padding-left: 1.25rem; }
+.bloc-fiche li + li { margin-top: .35rem; }
+.bloc-fiche .tableau-conteneur { margin-top: 1rem; }
+.bloc-fiche table { min-width: 620px; }
+.emplacement {
+  margin-top: 1rem; border: 1.5px dashed rgba(251, 191, 36, .65);
+  background: rgba(251, 191, 36, .07); border-radius: 14px; padding: .95rem 1.1rem;
+  color: var(--texte-doux);
+}
+.emplacement strong { color: var(--ambre); }
+.oral { margin-top: 1.4rem; padding: 1.6rem 1.7rem; }
+.oral ol { color: var(--texte-doux); padding-left: 1.35rem; }
+.oral li + li { margin-top: .45rem; }
+.synthese-modele { margin-top: 1.4rem; }
+@media (max-width: 640px) {
+  nav a { font-size: .8rem; padding: .32rem .52rem; }
+  .oral { padding: 1.3rem 1.2rem; }
+}
