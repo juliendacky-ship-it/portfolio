@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TechSolutions — Julien Dacky, BTS SIO SISR</title>
-<meta name="description" content="Portfolio de Julien Dacky, étudiant BTS SIO option SISR : support, systèmes et réseaux.">
+<title>TechSolutions — réalisation E6 — Julien Dacky, BTS SIO SISR</title>
+<meta name="description" content="Fiche E6 de Julien Dacky : TechSolutions, réseau multi-sites Cisco Packet Tracer, schéma, plan d'adressage, configurations, tests et compétences bloc 2.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307182b'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EJD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/style.css">
 <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
@@ -17,65 +17,123 @@
       <span class="monogramme" aria-hidden="true">JD</span>
       <span class="marque-texte">Julien Dacky<small>BTS SIO · Option SISR</small></span>
     </a>
-    <nav aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../parcours.html">Parcours</a><a href="../e5.html">Épreuve E5</a><a href="../e6.html">Épreuve E6</a><a href="../realisations.html">Réalisations</a><a href="../competences.html">Compétences</a><a href="../veille-technologique.html">Veille</a><a href="../certifications.html">Certifications</a><a href="../contact.html">Contact</a></nav>
+    <nav aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../parcours.html">Parcours</a><a href="../suivi-semestre.html">Suivi S1</a><a href="../e5.html">Épreuve E5</a><a href="../e6.html">Épreuve E6</a><a href="../realisations.html">Réalisations</a><a href="../competences.html">Compétences</a><a href="../veille-technologique.html">Veille</a><a href="../certifications.html">Certifications</a><a href="../contact.html">Contact</a></nav>
   </div>
 </header>
 <main id="contenu" class="conteneur">
 
-<p class="fil-ariane reveal"><a href="../realisations.html">Réalisations</a> <span aria-hidden="true">/</span> TechSolutions</p>
+<p class="fil-ariane reveal"><a href="../e6.html">Épreuve E6</a> <span aria-hidden="true">/</span> TechSolutions</p>
 <figure class="bandeau-projet reveal">
   <img src="../assets/img/projet-techsolutions.webp" alt="Illustration de trois bâtiments d'entreprise reliés par un réseau sécurisé" width="1280" height="720">
-  <figcaption>Illustration de présentation — ce n'est pas une capture du projet.</figcaption>
+  <figcaption>Illustration de présentation — ce n'est pas une capture de la maquette.</figcaption>
 </figure>
 <section class="tete-projet">
-  <p class="kicker reveal">Projet réseau multi-sites (Packet Tracer)</p>
+  <p class="kicker reveal">E6 · Réalisation unique du semestre 1 · maquette Cisco Packet Tracer</p>
   <h1 class="reveal">TechSolutions</h1>
-  <p class="etiquettes grandes reveal"><span class="etiquette">VLAN</span><span class="etiquette">VLSM</span><span class="etiquette">NAT / PAT</span><span class="etiquette">ACL · DMZ</span></p>
+  <p class="etiquettes grandes reveal"><span class="etiquette">VLAN</span><span class="etiquette">VLSM</span><span class="etiquette">Routage inter-VLAN</span><span class="etiquette">NAT / PAT</span><span class="etiquette">ACL · DMZ</span><span class="etiquette">Port-security</span></p>
 </section>
 
-<div class="grille-fiche">
-  <article class="bloc-fiche reveal">
+<div class="grille-fiche grille-rubriques">
+  <article class="bloc-fiche reveal" id="contexte-besoin">
     <span class="bloc-numero">01</span>
-    <h2>Contexte</h2>
-    <p>Projet de formation : une entreprise fictive avec plusieurs sites à interconnecter, en séparant les services et en protégeant les accès.</p>
+    <h2>Contexte et besoin</h2>
+    <p>Projet de formation : une entreprise fictive avec plusieurs sites à interconnecter, en séparant les services et en protégeant les accès. Le besoin est de concevoir l'adressage et la segmentation, d'assurer le routage entre VLAN et vers l'extérieur, puis d'appliquer des règles de sécurité.</p>
+    <div class="emplacement"><strong>À détailler par Julien :</strong> sites, services, utilisateurs, contraintes, objectifs et critères de réussite du cahier des charges.</div>
   </article>
-  <article class="bloc-fiche reveal">
+
+  <article class="bloc-fiche reveal" id="schema-adressage">
     <span class="bloc-numero">02</span>
-    <h2>Mission</h2>
-    <p>Concevoir l'adressage et la segmentation du réseau, assurer le routage entre VLAN et vers l'extérieur, et appliquer des règles de sécurité, le tout documenté dans un rapport technique.</p>
+    <h2>Schéma réseau et plan d'adressage</h2>
+    <div class="emplacement"><strong>Schéma à produire :</strong> exporter ou redessiner la topologie depuis Packet Tracer, avec équipements, liens, VLAN, noms et passerelles.</div>
+    <div class="tableau-conteneur">
+    <table>
+      <thead><tr><th scope="col">Site</th><th scope="col">VLAN</th><th scope="col">Réseau / masque</th><th scope="col">Passerelle</th><th scope="col">Équipements / noms</th></tr></thead>
+      <tbody>
+        <tr><td>À remplir</td><td>À remplir</td><td>À remplir</td><td>À remplir</td><td>À remplir</td></tr>
+        <tr><td>À remplir</td><td>À remplir</td><td>À remplir</td><td>À remplir</td><td>À remplir</td></tr>
+        <tr><td>À remplir</td><td>À remplir</td><td>À remplir</td><td>À remplir</td><td>À remplir</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Le tableau est volontairement vide : les adresses réelles seront relevées dans la maquette, sans adresse inventée.</p>
   </article>
-  <article class="bloc-fiche bloc-solution reveal">
+
+  <article class="bloc-fiche reveal" id="ressources">
     <span class="bloc-numero">03</span>
-    <h2>Solution</h2>
-    <p>Plan d'adressage en VLSM ; VLAN par service ; routage inter-VLAN ; NAT/PAT pour l'accès Internet ; listes de contrôle d'accès (ACL) ; zone démilitarisée (DMZ) pour les services exposés ; port-security sur les commutateurs ; maquette validée sur Packet Tracer et rapport technique rédigé.</p>
+    <h2>Description et ressources utilisées</h2>
+    <ul>
+      <li><strong>Maquette :</strong> Cisco Packet Tracer.</li>
+      <li><strong>Fonctions mises en œuvre :</strong> VLAN, VLSM, routage inter-VLAN, NAT/PAT, ACL, DMZ, port-security.</li>
+      <li><strong>Documentation existante :</strong> rapport technique rédigé pendant le projet.</li>
+    </ul>
+    <div class="emplacement"><strong>À relever dans la maquette :</strong> modèles d'équipements, systèmes, versions, nombre de sites, postes et serveurs simulés.</div>
+  </article>
+
+  <article class="bloc-fiche reveal" id="configurations">
+    <span class="bloc-numero">04</span>
+    <h2>Configurations commentées</h2>
+    <ul>
+      <li>Création des VLAN et affectation des ports.</li>
+      <li>Adressage VLSM et passerelles.</li>
+      <li>Routage inter-VLAN et accès extérieur en NAT/PAT.</li>
+      <li>Règles ACL et accès à la DMZ.</li>
+      <li>Port-security sur les commutateurs.</li>
+    </ul>
+    <div class="emplacement"><strong>À joindre :</strong> commandes ou captures de configuration, chacune commentée : objectif, effet, point de vigilance.</div>
+  </article>
+
+  <article class="bloc-fiche reveal" id="tests">
+    <span class="bloc-numero">05</span>
+    <h2>Tests de fonctionnement et résultats</h2>
+    <div class="tableau-conteneur">
+    <table>
+      <thead><tr><th scope="col">Test prévu</th><th scope="col">Résultat attendu</th><th scope="col">Résultat obtenu</th><th scope="col">Preuve</th></tr></thead>
+      <tbody>
+        <tr><td>Connectivité dans un VLAN</td><td>À préciser</td><td>À mesurer</td><td>Capture à ajouter</td></tr>
+        <tr><td>Routage inter-VLAN autorisé</td><td>À préciser</td><td>À mesurer</td><td>Capture à ajouter</td></tr>
+        <tr><td>Flux refusé par ACL</td><td>À préciser</td><td>À mesurer</td><td>Capture à ajouter</td></tr>
+        <tr><td>Accès aux services en DMZ</td><td>À préciser</td><td>À mesurer</td><td>Capture à ajouter</td></tr>
+        <tr><td>NAT/PAT vers l'extérieur</td><td>À préciser</td><td>À mesurer</td><td>Capture à ajouter</td></tr>
+        <tr><td>Port-security</td><td>À préciser</td><td>À mesurer</td><td>Capture à ajouter</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="bloc-fiche reveal" id="competences-bloc2">
+    <span class="bloc-numero">06</span>
+    <h2>Compétences du bloc 2</h2>
+    <p>Domaines techniques mobilisés, présentés prudemment en attendant les intitulés officiels et la validation du formateur :</p>
+    <ul>
+      <li>Concevoir une architecture réseau segmentée et son plan d'adressage.</li>
+      <li>Installer et configurer les équipements et services réseau de la maquette.</li>
+      <li>Administrer le routage, la traduction d'adresses et le filtrage des flux.</li>
+      <li>Tester, diagnostiquer et documenter le fonctionnement.</li>
+    </ul>
+    <div class="emplacement"><strong>À valider :</strong> intitulés officiels du bloc 2 et cases du tableau de synthèse avec le formateur.</div>
   </article>
 </div>
 
 <section class="section deux-cartes">
   <article class="carte reveal">
-    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
-    <h3>Compétences couvertes</h3>
-    <ul><li><strong>Gérer le patrimoine informatique</strong> — conception et documentation de l'architecture réseau de l'entreprise.</li><li><strong>Mettre à disposition des utilisateurs un service informatique</strong> — mise en place de la connectivité entre sites et services.</li><li><strong>Travailler en mode projet</strong> — rapport technique structuré, du cahier des charges aux tests.</li></ul>
+    <h3>Maquette conservée</h3>
+    <p>Conserver le fichier Cisco Packet Tracer de TechSolutions, une copie de sauvegarde et, si possible, un export. Vérifier l'ouverture avant l'oral : l'évolution demandée par la commission portera sur cette maquette.</p>
+    <p><span class="statut statut-afaire">Export et sauvegarde à faire</span></p>
   </article>
   <article class="carte reveal">
-    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8.5 7L4 12l4.5 5M15.5 7L20 12l-4.5 5M13.4 4.5l-2.8 15"/></svg></span>
-    <h3>Outils et technologies</h3>
-    <p>Cisco Packet Tracer, VLAN, VLSM, NAT/PAT, ACL, DMZ, port-security</p>
+    <h3>Évolution en moins d'une heure</h3>
+    <p>Entraînements génériques à réaliser, non présentés comme déjà faits : ajouter un VLAN et un poste, modifier une règle ACL, ajouter un service en DMZ, puis tester et justifier chaque configuration.</p>
+    <p><span class="statut statut-attente">Entraînement à faire</span></p>
   </article>
 </section>
 
-<div class="a-completer reveal">
-  <h2>Preuves à ajouter</h2>
-  <p>Schéma, captures anonymisées (sans adresse IP publique, nom d'utilisateur ni mot de passe), compte rendu et tests de validation : à déposer ici par Julien avant l'épreuve.</p>
-</div>
-
-<p class="retour reveal"><a class="lien-fleche" href="../realisations.html"><span aria-hidden="true">←</span> Toutes les réalisations</a></p>
+<p class="retour reveal"><a class="lien-fleche" href="../e6.html"><span aria-hidden="true">←</span> Retour à l'épreuve E6</a></p>
 
 </main>
 <footer>
   <div class="conteneur pied-interieur">
     <p>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR</p>
-    <p><a href="../e5.html">Épreuve E5</a> · <a href="../e6.html">Épreuve E6</a> · <a href="../certifications.html">Certifications</a> · <a href="../mentions-legales.html">Mentions légales</a> · <a href="../contact.html">Contact</a></p>
+    <p><a href="../suivi-semestre.html">Suivi S1</a> · <a href="../e5.html">Épreuve E5</a> · <a href="../e6.html">Épreuve E6</a> · <a href="../certifications.html">Certifications</a> · <a href="../mentions-legales.html">Mentions légales</a> · <a href="../contact.html">Contact</a></p>
   </div>
 </footer>
 <script src="../assets/script.js"></script>

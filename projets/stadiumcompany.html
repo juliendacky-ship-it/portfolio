@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StadiumCompany — Julien Dacky, BTS SIO SISR</title>
-<meta name="description" content="Portfolio de Julien Dacky, étudiant BTS SIO option SISR : support, systèmes et réseaux.">
+<meta name="description" content="Fiche E5 de Julien Dacky : StadiumCompany, contexte, besoin, solution justifiée, mise en œuvre, tests, documentation et compétences bloc 1.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307182b'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='26' font-weight='700' fill='%2322d3ee' text-anchor='middle'%3EJD%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/style.css">
 <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
@@ -17,65 +17,100 @@
       <span class="monogramme" aria-hidden="true">JD</span>
       <span class="marque-texte">Julien Dacky<small>BTS SIO · Option SISR</small></span>
     </a>
-    <nav aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../parcours.html">Parcours</a><a href="../e5.html">Épreuve E5</a><a href="../e6.html">Épreuve E6</a><a href="../realisations.html">Réalisations</a><a href="../competences.html">Compétences</a><a href="../veille-technologique.html">Veille</a><a href="../certifications.html">Certifications</a><a href="../contact.html">Contact</a></nav>
+    <nav aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../parcours.html">Parcours</a><a href="../suivi-semestre.html">Suivi S1</a><a href="../e5.html">Épreuve E5</a><a href="../e6.html">Épreuve E6</a><a href="../realisations.html">Réalisations</a><a href="../competences.html">Compétences</a><a href="../veille-technologique.html">Veille</a><a href="../certifications.html">Certifications</a><a href="../contact.html">Contact</a></nav>
   </div>
 </header>
 <main id="contenu" class="conteneur">
 
-<p class="fil-ariane reveal"><a href="../realisations.html">Réalisations</a> <span aria-hidden="true">/</span> StadiumCompany</p>
+<p class="fil-ariane reveal"><a href="../e5.html">Épreuve E5</a> <span aria-hidden="true">/</span> StadiumCompany</p>
 <figure class="bandeau-projet reveal">
   <img src="../assets/img/projet-stadiumcompany.webp" alt="Illustration d'une infrastructure virtualisée supervisée, protégée par un pare-feu" width="1280" height="720">
   <figcaption>Illustration de présentation — ce n'est pas une capture du projet.</figcaption>
 </figure>
 <section class="tete-projet">
-  <p class="kicker reveal">Projet d'infrastructure virtualisée</p>
+  <p class="kicker reveal">E5 · Réalisation 2 — service réseau et supervision · projet de formation</p>
   <h1 class="reveal">StadiumCompany</h1>
   <p class="etiquettes grandes reveal"><span class="etiquette">Active Directory</span><span class="etiquette">pfSense</span><span class="etiquette">Wazuh</span><span class="etiquette">DNS / DHCP</span></p>
 </section>
 
-<div class="grille-fiche">
-  <article class="bloc-fiche reveal">
+<div class="grille-fiche grille-rubriques">
+  <article class="bloc-fiche reveal" id="contexte">
     <span class="bloc-numero">01</span>
     <h2>Contexte</h2>
-    <p>Projet de formation : concevoir l'infrastructure informatique d'une organisation fictive, avec des services d'annuaire et de réseau fiables et une supervision de la sécurité.</p>
+    <p>Projet de formation : concevoir l'infrastructure informatique d'une organisation fictive, avec des services d'annuaire et de réseau fiables et une supervision de la sécurité, dans un environnement virtualisé.</p>
+    <div class="emplacement"><strong>À préciser par Julien :</strong> taille de l'organisation, utilisateurs et services concernés, existant technique, acteurs et cadre du projet.</div>
   </article>
-  <article class="bloc-fiche reveal">
+  <article class="bloc-fiche reveal" id="besoin">
     <span class="bloc-numero">02</span>
-    <h2>Mission</h2>
-    <p>Mettre en place un environnement virtualisé complet : annuaire Active Directory, services DNS et DHCP redondants, filtrage pfSense et détection d'événements avec Wazuh, puis documenter l'exploitation.</p>
+    <h2>Besoin exprimé</h2>
+    <p>Mettre à disposition des utilisateurs des comptes et des services réseau fiables, filtrer les accès et détecter les événements de sécurité, tout en documentant l'exploitation pour pouvoir administrer l'infrastructure.</p>
+    <div class="emplacement"><strong>À détailler :</strong> contraintes du cahier des charges, délais, niveau de sécurité attendu et critères de réussite.</div>
   </article>
-  <article class="bloc-fiche bloc-solution reveal">
+  <article class="bloc-fiche bloc-solution reveal" id="solution">
     <span class="bloc-numero">03</span>
-    <h2>Solution</h2>
-    <p>Machines virtuelles Windows Server et Linux ; Active Directory pour les comptes et les droits ; DNS/DHCP en failover pour la continuité de service ; pfSense en pare-feu ; Wazuh en SIEM pour centraliser et analyser les journaux ; documentation d'exploitation rédigée.</p>
+    <h2>Solution retenue et justifiée</h2>
+    <ul>
+      <li><strong>Active Directory</strong> pour centraliser les comptes et les droits.</li>
+      <li><strong>DNS et DHCP en bascule (failover)</strong> pour la continuité de service.</li>
+      <li><strong>pfSense</strong> pour le filtrage réseau.</li>
+      <li><strong>Wazuh</strong> pour centraliser et analyser les journaux de sécurité.</li>
+      <li><strong>Virtualisation</strong> pour déployer et tester l'ensemble dans un laboratoire.</li>
+    </ul>
+    <div class="emplacement"><strong>À expliciter :</strong> alternatives écartées, limites de la solution et raisons des choix, avec les éléments réellement comparés pendant le projet.</div>
+  </article>
+  <article class="bloc-fiche reveal" id="mise-en-oeuvre">
+    <span class="bloc-numero">04</span>
+    <h2>Mise en œuvre</h2>
+    <ul>
+      <li>Machines virtuelles Windows Server et Linux.</li>
+      <li>Annuaire Active Directory, comptes et droits d'accès.</li>
+      <li>Services DNS et DHCP en failover.</li>
+      <li>Pare-feu pfSense.</li>
+      <li>SIEM Wazuh pour la supervision des journaux.</li>
+      <li>Documentation d'exploitation.</li>
+    </ul>
+    <div class="emplacement"><strong>Captures commentées à ajouter :</strong> configurations AD, DNS/DHCP, pfSense et Wazuh, anonymisées et expliquées.</div>
+  </article>
+  <article class="bloc-fiche reveal" id="tests">
+    <span class="bloc-numero">05</span>
+    <h2>Tests et résultats</h2>
+    <p>Tests à documenter pour prouver le service : ouverture de session et droits, résolution DNS, attribution DHCP et bascule, filtrage pfSense, remontée et lecture d'événements dans Wazuh.</p>
+    <div class="emplacement"><strong>À produire :</strong> captures avant / après, résultat attendu, résultat obtenu et correction éventuelle. Aucun résultat n'est affirmé sans preuve.</div>
+  </article>
+  <article class="bloc-fiche reveal" id="documentation">
+    <span class="bloc-numero">06</span>
+    <h2>Documentation produite</h2>
+    <p>Documentation d'exploitation de l'infrastructure rédigée pendant le projet, pour administrer les services et retrouver les configurations.</p>
+    <div class="emplacement"><strong>À joindre :</strong> fichier ou extrait PDF de la documentation, schéma réseau et procédure d'exploitation courte.</div>
   </article>
 </div>
 
 <section class="section deux-cartes">
   <article class="carte reveal">
-    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></span>
-    <h3>Compétences couvertes</h3>
-    <ul><li><strong>Gérer le patrimoine informatique</strong> — inventaire et administration des services et des comptes de l'infrastructure.</li><li><strong>Mettre à disposition des utilisateurs un service informatique</strong> — déploiement des services DNS, DHCP et annuaire pour les utilisateurs.</li><li><strong>Répondre aux incidents et aux demandes d'assistance</strong> — supervision des journaux avec Wazuh pour détecter et analyser les incidents.</li></ul>
+    <h3>Compétences du bloc 1 identifiées</h3>
+    <ul><li><strong>01 · Gérer le patrimoine informatique</strong> — administration des services, des comptes et de l'infrastructure.</li><li><strong>02 · Répondre aux incidents et aux demandes d'assistance et d'évolution</strong> — supervision des journaux avec Wazuh pour détecter et analyser les incidents.</li><li><strong>05 · Mettre à disposition des utilisateurs un service informatique</strong> — déploiement des services annuaire, DNS et DHCP.</li></ul>
+    <p>Ces compétences sont reprises dans le <a href="../e5.html#tableau-synthese">tableau de synthèse</a>, à valider par le formateur.</p>
   </article>
   <article class="carte reveal">
-    <span class="carte-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8.5 7L4 12l4.5 5M15.5 7L20 12l-4.5 5M13.4 4.5l-2.8 15"/></svg></span>
     <h3>Outils et technologies</h3>
-    <p>VMware / VirtualBox, Windows Server, Active Directory, DNS, DHCP, pfSense, Wazuh</p>
+    <p>VMware / VirtualBox, Windows Server, Linux, Active Directory, DNS, DHCP, pfSense, Wazuh.</p>
   </article>
 </section>
 
-<div class="a-completer reveal">
-  <h2>Preuves à ajouter</h2>
-  <p>Schéma, captures anonymisées (sans adresse IP publique, nom d'utilisateur ni mot de passe), compte rendu et tests de validation : à déposer ici par Julien avant l'épreuve.</p>
-</div>
+<section class="carte reveal oral">
+  <p class="kicker">Présentation orale · 5 minutes</p>
+  <h2>Plan de présentation</h2>
+  <ol><li>Minute 1 — Contexte et besoin : organisation fictive et services attendus.</li><li>Minute 2 — Solution : AD, DNS/DHCP en bascule, pfSense et Wazuh, et pourquoi ces choix.</li><li>Minutes 3 et 4 — Mise en œuvre et démonstration ou captures des services.</li><li>Minute 5 — Tests, documentation d'exploitation, compétences et limites.</li></ol>
+  <p><span class="statut statut-attente">Plan prêt — entraînement à faire avec démonstration ou captures</span></p>
+</section>
 
-<p class="retour reveal"><a class="lien-fleche" href="../realisations.html"><span aria-hidden="true">←</span> Toutes les réalisations</a></p>
+<p class="retour reveal"><a class="lien-fleche" href="../e5.html"><span aria-hidden="true">←</span> Retour à l'épreuve E5</a></p>
 
 </main>
 <footer>
   <div class="conteneur pied-interieur">
     <p>© <span id="annee">2026</span> Julien Dacky · Portfolio BTS SIO option SISR</p>
-    <p><a href="../e5.html">Épreuve E5</a> · <a href="../e6.html">Épreuve E6</a> · <a href="../certifications.html">Certifications</a> · <a href="../mentions-legales.html">Mentions légales</a> · <a href="../contact.html">Contact</a></p>
+    <p><a href="../suivi-semestre.html">Suivi S1</a> · <a href="../e5.html">Épreuve E5</a> · <a href="../e6.html">Épreuve E6</a> · <a href="../certifications.html">Certifications</a> · <a href="../mentions-legales.html">Mentions légales</a> · <a href="../contact.html">Contact</a></p>
   </div>
 </footer>
 <script src="../assets/script.js"></script>
